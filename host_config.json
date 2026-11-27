@@ -1,0 +1,7 @@
+{
+    "bc_ip": "<broadcast-ip-address>",
+    "bc_port": 65433,
+    "port": 65432,
+    "wallet_id": "<wallet-id>",
+    "wallet_host_addr": "localhost"
+}

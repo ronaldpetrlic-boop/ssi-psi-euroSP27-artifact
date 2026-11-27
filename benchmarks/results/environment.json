@@ -1,0 +1,11 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "processor": "",
+  "machine": "x86_64",
+  "suite": "P256_XMD:SHA-256_SSWU_RO_",
+  "repetitions": 15,
+  "prime_generation": "not used",
+  "notes": "RFC 9380 test vector checked before benchmark; checked-in paper measurements use the OpenSSL backend.",
+  "scalar_multiplication_backend": "openssl"
+}
